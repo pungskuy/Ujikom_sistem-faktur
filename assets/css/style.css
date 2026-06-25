@@ -1,0 +1,215 @@
+/* Layout Sistem Faktur Penjualan - Ujikom */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f9;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.site-header {
+    background: linear-gradient(135deg, #1e3a5f 0%, #2c5282 100%);
+    color: white;
+    padding: 15px 30px;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+.site-header h1 {
+    font-size: 1.5rem;
+    margin-bottom: 3px;
+}
+
+.site-header p {
+    font-size: 0.85rem;
+    opacity: 0.85;
+}
+
+.site-nav {
+    background-color: #2d3748;
+    padding: 0;
+}
+
+.site-nav .nav-link {
+    color: #e2e8f0 !important;
+    padding: 12px 20px !important;
+    font-size: 0.9rem;
+    transition: background 0.2s;
+}
+
+.site-nav .nav-link:hover,
+.site-nav .nav-link.active {
+    background-color: #4a5568;
+    color: #fff !important;
+}
+
+.main-wrapper {
+    display: flex;
+    flex: 1;
+}
+
+.sidebar {
+    width: 240px;
+    min-width: 240px;
+    background-color: #fff;
+    border-right: 1px solid #e2e8f0;
+    padding: 20px 0;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.05);
+}
+
+.sidebar .menu-title {
+    padding: 8px 20px;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: #a0aec0;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.sidebar .menu-item {
+    display: block;
+    padding: 10px 20px 10px 30px;
+    color: #4a5568;
+    text-decoration: none;
+    font-size: 0.9rem;
+    border-left: 3px solid transparent;
+    transition: all 0.2s;
+}
+
+.sidebar .menu-item:hover {
+    background-color: #edf2f7;
+    color: #2b6cb0;
+    border-left-color: #2b6cb0;
+}
+
+.sidebar .menu-item.active {
+    background-color: #ebf8ff;
+    color: #2b6cb0;
+    border-left-color: #2b6cb0;
+    font-weight: 600;
+}
+
+.sidebar .submenu {
+    padding-left: 15px;
+}
+
+.sidebar .submenu .menu-item {
+    font-size: 0.85rem;
+    padding: 7px 20px 7px 25px;
+}
+
+.content-area {
+    flex: 1;
+    padding: 25px 30px;
+    overflow-x: auto;
+}
+
+.content-area .page-title {
+    font-size: 1.4rem;
+    color: #2d3748;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.site-footer {
+    background-color: #2d3748;
+    color: #a0aec0;
+    text-align: center;
+    padding: 12px;
+    font-size: 0.85rem;
+}
+
+.card {
+    border: none;
+    box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+    border-radius: 8px;
+}
+
+.card-header {
+    background-color: #fff;
+    border-bottom: 1px solid #e2e8f0;
+    font-weight: 600;
+}
+
+.table th {
+    background-color: #edf2f7;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+}
+
+.stat-card {
+    border-radius: 10px;
+    padding: 20px;
+    color: white;
+    text-align: center;
+}
+
+.stat-card h3 {
+    font-size: 2rem;
+    margin-bottom: 5px;
+}
+
+.stat-card p {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+.stat-blue { background: linear-gradient(135deg, #3182ce, #2b6cb0); }
+.stat-green { background: linear-gradient(135deg, #38a169, #2f855a); }
+.stat-orange { background: linear-gradient(135deg, #dd6b20, #c05621); }
+.stat-purple { background: linear-gradient(135deg, #805ad5, #6b46c1); }
+
+@media print {
+    .site-header, .site-nav, .sidebar, .site-footer, .no-print {
+        display: none !important;
+    }
+    .main-wrapper {
+        display: block;
+    }
+    .content-area {
+        padding: 0;
+        width: 100%;
+    }
+    body {
+        background: white;
+    }
+}
+
+.invoice-box {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 30px;
+    border: 1px solid #eee;
+    background: white;
+}
+
+.invoice-box table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.invoice-box table td, .invoice-box table th {
+    padding: 8px;
+    border-bottom: 1px solid #eee;
+}
+
+.invoice-header {
+    text-align: center;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #333;
+    padding-bottom: 15px;
+}
+
+.invoice-header h2 {
+    font-size: 1.5rem;
+    color: #333;
+}
